@@ -1,6 +1,3 @@
-// Подключение игры к серверу.
-// API: адрес /api на этом сайте. Vercel (файл vercel.json) перенаправляет его на сервер Wispbyte http://78.154.103.43:12180
-// PeerJS: по умолчанию бесплатное облако PeerJS (работает с любого https-сайта).
-// Свой PeerJS-сервер на Wispbyte можно включить только если у сервера есть https-адрес (домен), тогда:
-//   PEER: { host: 'ваш-домен', port: 443, path: '/peerjs', secure: true }
-window.PK_CFG = { SRVC: '/api', PEER: null };
+// Подключение к серверу. На сайте (https) игра идёт через /api (его пересылает vercel.json),
+// в редакторе или из файла подключается напрямую к серверу Wispbyte.
+window.PK_CFG = { SRVC: '/api', DIRECT: 'http://78.154.103.43:12180/', PEER: null };
