@@ -1,5 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/api", "destination": "http://78.154.103.43:12180/" }
-  ]
-}
